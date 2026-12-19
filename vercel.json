@@ -3,7 +3,7 @@
   "services": {
     "app": {
       "root": ".",
-      "framework": "fastapi"
+      "framework": "fastapi",
       "entrypoint": "app/main.py"
     },
     "frontend": {
