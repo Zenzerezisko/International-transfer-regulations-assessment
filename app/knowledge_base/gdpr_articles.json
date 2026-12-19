@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0.0",
+  "rules_version": "2026-12-17",
+  "source_version": "Regulation (EU) 2016/679 (GDPR), OJ L 119, 4 May 2016",
+  "sources": {
+    "gdpr": {
+      "title": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/",
+      "version": "OJ L 119, 4 May 2016"
+    },
+    "edpb_dpia": {
+      "title": "EDPB: Data protection impact assessment",
+      "url": "https://www.edpb.europa.eu/topics/accountability-and-compliance-tools/data-protection-impact-assessment_en",
+      "version": "Current EDPB topic page; verify applicable national supervisory authority lists"
+    },
+    "edpb_controller_processor": {
+      "title": "EDPB Guidelines 07/2020 on the concepts of controller and processor",
+      "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-072020-concepts-controller-and-processor-gdpr_en",
+      "version": "Version 2.0, adopted 7 July 2021"
+    },
+    "edpb_transfer": {
+      "title": "EDPB Guidelines 05/2021 on the interplay between Article 3 and Chapter V",
+      "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-052021-on-the-interplay-between-the-application-of-article-3-and-the_en",
+      "version": "Version 2.0, final version, 24 February 2023"
+    }
+  },
+  "rules": [
+    {
+      "id": "article_5",
+      "provision": "GDPR Article 5(1)(a)-(f), Article 5(2)",
+      "title": "Data protection principles and accountability",
+      "requirement": "Personal data must be processed according to the principles, including purpose limitation, data minimisation, accuracy, storage limitation, integrity and confidentiality; the controller must be able to demonstrate compliance.",
+      "source_id": "gdpr",
+      "questionnaire_fields": ["processing_purpose", "personal_data_categories", "data_subject_categories", "retention_period", "model_training", "other_secondary_purposes", "secondary_purposes", "evidence"],
+      "limitations": "The questionnaire does not establish fairness, transparency, necessity, accuracy controls, purpose compatibility, retention schedule implementation, or accountability records."
+    },
+    {
+      "id": "article_6",
+      "provision": "GDPR Article 6(1)",
+      "title": "Lawfulness of processing",
+      "requirement": "Processing must have at least one applicable Article 6(1) lawful basis; the basis must fit the actual processing and purpose.",
+      "source_id": "gdpr",
+      "questionnaire_fields": ["lawful_basis", "processing_purpose"],
+      "limitations": "A selected basis is only a reported basis; the engine does not assess necessity, balancing, consent validity, or the required legal foundation."
+    },
+    {
+      "id": "article_9",
+      "provision": "GDPR Article 9(1)-(2)",
+      "title": "Special-category data",
+      "requirement": "Processing special-category data is prohibited unless an Article 9(2) condition applies, in addition to an Article 6 lawful basis.",
+      "source_id": "gdpr",
+      "questionnaire_fields": ["special_category_data", "personal_data_categories", "lawful_basis"],
+      "limitations": "The questionnaire does not identify which Article 9(2) condition is relied upon or establish that its conditions are met."
+    },
+    {
+      "id": "article_28",
+      "provision": "GDPR Article 28(1)-(4)",
+      "title": "Processor requirements",
+      "requirement": "A controller must use processors providing sufficient guarantees; processing by a processor must be governed by a binding contract or legal act containing the required terms. Subprocessor conditions also apply.",
+      "source_id": "gdpr",
+      "questionnaire_fields": ["vendor_role", "vendor_questionnaire", "evidence.dpa", "evidence.subprocessor_list", "subprocessors"],
+      "limitations": "Document availability does not establish contract content, sufficient guarantees, authorisation, or effective flow-down terms."
+    },
+    {
+      "id": "article_32",
+      "provision": "GDPR Article 32(1)-(4)",
+      "title": "Security of processing",
+      "requirement": "Controllers and processors must implement technical and organisational measures appropriate to the risk, taking into account the specified contextual factors.",
+      "source_id": "gdpr",
+      "questionnaire_fields": ["encryption_in_transit", "encryption_at_rest", "encryption_key_ownership", "vendor_can_access_plaintext", "pseudonymisation", "access_controls", "security_certifications", "data_deletion_capabilities", "evidence.security_documentation"],
+      "limitations": "Encryption and certifications are relevant facts but do not alone establish or negate Article 32 adequacy."
+    },
+    {
+      "id": "article_35",
+      "provision": "GDPR Article 35(1)-(4)",
+      "title": "Data protection impact assessment",
+      "requirement": "A controller must carry out a DPIA before processing likely to result in high risk; Article 35(3) identifies cases where a DPIA is required, and supervisory authorities publish lists.",
+      "source_id": "gdpr",
+      "questionnaire_fields": ["special_category_data", "data_subject_categories", "personal_data_categories", "processing_purpose"],
+      "limitations": "The questionnaire does not capture scale, systematic monitoring, nature/context, the applicable national list, or a full high-risk assessment."
+    },
+    {
+      "id": "article_44",
+      "provision": "GDPR Article 44",
+      "title": "General principle for transfers",
+      "requirement": "A Chapter V transfer must comply with Chapter V and preserve the level of protection guaranteed by the GDPR.",
+      "source_id": "gdpr",
+      "questionnaire_fields": ["transfer_mechanism", "adequacy_framework_coverage", "destination_country", "scc_status", "transfer_impact_assessment_status"],
+      "limitations": "Requires a transfer screening result and review of the particular transfer route; the selected mechanism is not validated by this rule."
+    },
+    {
+      "id": "article_45",
+      "provision": "GDPR Article 45(1)-(5)",
+      "title": "Transfers based on an adequacy decision",
+      "requirement": "A transfer may rely on a Commission adequacy decision only within that decision's scope and while it remains in force.",
+      "source_id": "gdpr",
+      "questionnaire_fields": ["destination_country", "adequacy_framework_coverage", "transfer_mechanism"],
+      "limitations": "Country-level lookup does not confirm that a recipient, sector, or data flow is within scope."
+    },
+    {
+      "id": "article_46",
+      "provision": "GDPR Article 46(1)-(3)",
+      "title": "Transfers subject to appropriate safeguards",
+      "requirement": "Without an Article 45 decision, a transfer may proceed with appropriate safeguards and enforceable rights and effective remedies, using a mechanism in Article 46.",
+      "source_id": "gdpr",
+      "questionnaire_fields": ["transfer_mechanism", "scc_status", "transfer_impact_assessment_status", "evidence.scc_documentation"],
+      "limitations": "The engine does not validate SCC module, parties, annexes, supplementary measures, enforceability, or any required authorisation."
+    },
+    {
+      "id": "article_47",
+      "provision": "GDPR Article 47",
+      "title": "Binding corporate rules",
+      "requirement": "BCRs must meet Article 47 requirements and be approved by the competent supervisory authority.",
+      "source_id": "gdpr",
+      "questionnaire_fields": ["transfer_mechanism", "transfer_mechanism_details"],
+      "limitations": "The questionnaire does not capture approval, binding effect, content, group scope, or onward-transfer controls."
+    },
+    {
+      "id": "article_48",
+      "provision": "GDPR Article 48",
+      "title": "Transfers or disclosures not authorised by Union law",
+      "requirement": "A third-country court or administrative decision requiring transfer or disclosure is not by itself a basis for recognition or enforcement, without prejudice to other Chapter V grounds and applicable international agreements.",
+      "source_id": "gdpr",
+      "questionnaire_fields": [],
+      "limitations": "The questionnaire does not ask about third-country public-authority demands or international agreements."
+    },
+    {
+      "id": "article_49",
+      "provision": "GDPR Article 49(1)-(6)",
+      "title": "Derogations for specific situations",
+      "requirement": "Article 49 derogations apply only under their stated conditions and are not a general substitute for an adequacy decision or safeguards.",
+      "source_id": "gdpr",
+      "questionnaire_fields": ["transfer_mechanism", "transfer_mechanism_details"],
+      "limitations": "The questionnaire does not capture the fact pattern or conditions needed to assess a derogation."
+    }
+  ]
+}

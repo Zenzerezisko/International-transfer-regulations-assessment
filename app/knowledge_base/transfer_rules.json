@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0.0",
+  "knowledge_base_version": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "sources": [
+    {
+      "id": "edpb_guidelines_05_2021_v2",
+      "title": "EDPB Guidelines 05/2021 on the interplay between Article 3 and Chapter V, version 2.0",
+      "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-052021-on-the-interplay-between-the-application-of-article-3-and-the_en",
+      "relevant_sections": "Executive summary and paragraphs 10-15"
+    },
+    {
+      "id": "gdpr_eur_lex",
+      "title": "Regulation (EU) 2016/679 (GDPR), EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/",
+      "relevant_articles": [3, 44, 45, 46]
+    },
+    {
+      "id": "commission_adequacy_decisions",
+      "title": "European Commission: Adequacy decisions",
+      "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+      "relevant_content": "Commission list of adequacy decisions and their described scope"
+    }
+  ],
+  "transfer_criteria": [
+    {
+      "id": "exporter_subject_to_gdpr",
+      "description": "A controller or processor (exporter) is subject to the GDPR for the processing in question.",
+      "provisions": ["GDPR Article 3", "GDPR Chapter V", "EDPB Guidelines 05/2021 v2.0, criterion 1"]
+    },
+    {
+      "id": "data_made_available_to_another_party",
+      "description": "The exporter discloses or otherwise makes the personal data available to another controller, joint controller, or processor (importer).",
+      "provisions": ["GDPR Chapter V", "EDPB Guidelines 05/2021 v2.0, criterion 2"]
+    },
+    {
+      "id": "importer_in_third_country",
+      "description": "The importer is in a third country or is an international organisation. Its own GDPR Article 3 applicability does not decide this criterion.",
+      "provisions": ["GDPR Article 3", "GDPR Chapter V", "EDPB Guidelines 05/2021 v2.0, criterion 3"]
+    }
+  ],
+  "eu_eea_jurisdictions": [
+    {"name": "Austria", "aliases": ["AT"]},
+    {"name": "Belgium", "aliases": ["BE"]},
+    {"name": "Bulgaria", "aliases": ["BG"]},
+    {"name": "Croatia", "aliases": ["HR"]},
+    {"name": "Cyprus", "aliases": ["CY"]},
+    {"name": "Czechia", "aliases": ["Czech Republic", "CZ"]},
+    {"name": "Denmark", "aliases": ["DK"]},
+    {"name": "Estonia", "aliases": ["EE"]},
+    {"name": "Finland", "aliases": ["FI"]},
+    {"name": "France", "aliases": ["FR"]},
+    {"name": "Germany", "aliases": ["DE"]},
+    {"name": "Greece", "aliases": ["GR"]},
+    {"name": "Hungary", "aliases": ["HU"]},
+    {"name": "Ireland", "aliases": ["IE"]},
+    {"name": "Italy", "aliases": ["IT"]},
+    {"name": "Latvia", "aliases": ["LV"]},
+    {"name": "Lithuania", "aliases": ["LT"]},
+    {"name": "Luxembourg", "aliases": ["LU"]},
+    {"name": "Malta", "aliases": ["MT"]},
+    {"name": "Netherlands", "aliases": ["The Netherlands", "NL"]},
+    {"name": "Poland", "aliases": ["PL"]},
+    {"name": "Portugal", "aliases": ["PT"]},
+    {"name": "Romania", "aliases": ["RO"]},
+    {"name": "Slovakia", "aliases": ["SK"]},
+    {"name": "Slovenia", "aliases": ["SI"]},
+    {"name": "Spain", "aliases": ["ES"]},
+    {"name": "Sweden", "aliases": ["SE"]},
+    {"name": "Iceland", "aliases": ["IS"]},
+    {"name": "Liechtenstein", "aliases": ["LI"]},
+    {"name": "Norway", "aliases": ["NO"]}
+  ],
+  "adequacy_decisions": [
+    {"destination": "Andorra", "aliases": [], "scope": "countrywide", "decision_reference": "Commission adequacy decisions list"},
+    {"destination": "Argentina", "aliases": [], "scope": "countrywide", "decision_reference": "Commission adequacy decisions list"},
+    {"destination": "Brazil", "aliases": [], "scope": "countrywide", "decision_reference": "Commission adequacy decision adopted 2026-01-26"},
+    {"destination": "Canada", "aliases": [], "scope": "commercial_organisations", "decision_reference": "Commission adequacy decisions list; commercial organisations only"},
+    {"destination": "Faroe Islands", "aliases": ["Faroe Islands (the)"], "scope": "countrywide", "decision_reference": "Commission adequacy decisions list"},
+    {"destination": "Guernsey", "aliases": [], "scope": "countrywide", "decision_reference": "Commission adequacy decisions list"},
+    {"destination": "Israel", "aliases": [], "scope": "countrywide", "decision_reference": "Commission adequacy decisions list"},
+    {"destination": "Isle of Man", "aliases": [], "scope": "countrywide", "decision_reference": "Commission adequacy decisions list"},
+    {"destination": "Japan", "aliases": [], "scope": "countrywide", "decision_reference": "Commission adequacy decisions list"},
+    {"destination": "Jersey", "aliases": [], "scope": "countrywide", "decision_reference": "Commission adequacy decisions list"},
+    {"destination": "New Zealand", "aliases": [], "scope": "countrywide", "decision_reference": "Commission adequacy decisions list"},
+    {"destination": "Republic of Korea", "aliases": ["South Korea", "Korea, Republic of"], "scope": "countrywide", "decision_reference": "Commission adequacy decisions list; reviewed 2026-07-23"},
+    {"destination": "Switzerland", "aliases": [], "scope": "countrywide", "decision_reference": "Commission adequacy decisions list"},
+    {"destination": "United Kingdom", "aliases": ["UK", "Great Britain"], "scope": "countrywide", "decision_reference": "GDPR adequacy decision renewed 2025-12-19"},
+    {"destination": "United States", "aliases": ["USA", "US"], "scope": "participating_organisations", "framework": "EU-US Data Privacy Framework", "decision_reference": "Commission adequacy decision adopted 2023-07-10"},
+    {"destination": "Uruguay", "aliases": [], "scope": "countrywide", "decision_reference": "Commission adequacy decisions list"}
+  ],
+  "article_46_mechanisms": [
+    {"id": "legally_binding_public_instrument", "name": "Legally binding and enforceable instrument between public authorities or bodies", "reference": "GDPR Article 46(2)(a)"},
+    {"id": "binding_corporate_rules", "name": "Binding corporate rules", "reference": "GDPR Article 46(2)(b)"},
+    {"id": "standard_contractual_clauses", "name": "Standard data protection clauses adopted by the Commission", "reference": "GDPR Article 46(2)(c)"},
+    {"id": "supervisory_authority_clauses", "name": "Standard data protection clauses adopted by a supervisory authority and approved by the Commission", "reference": "GDPR Article 46(2)(d)"},
+    {"id": "approved_code", "name": "Approved code of conduct with binding and enforceable commitments", "reference": "GDPR Article 46(2)(e)"},
+    {"id": "approved_certification", "name": "Approved certification mechanism with binding and enforceable commitments", "reference": "GDPR Article 46(2)(f)"},
+    {"id": "authorised_contractual_clauses", "name": "Contractual clauses authorised by a supervisory authority", "reference": "GDPR Article 46(3)(a)"}
+  ]
+}
